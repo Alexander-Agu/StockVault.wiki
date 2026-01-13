@@ -1,5 +1,3 @@
-# StockVault API – Authentication & User Onboarding
-
 This document defines the **API endpoint design and behaviour** for **User Authentication, Onboarding, and Profile Management** in the StockVault platform. It is intended for backend, frontend.
 
 ---
